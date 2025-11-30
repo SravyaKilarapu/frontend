@@ -1,0 +1,10 @@
+.logoutBtn {
+  background: #333;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
